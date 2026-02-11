@@ -1,4 +1,4 @@
-# Hi 👋, I'm Rajan
+# Hey..., I'm Rajan
 
 I'm an engineering student from India, focused on building strong fundamentals in
 programming, problem-solving, and software development.
