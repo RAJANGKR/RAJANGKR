@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="256" viewBox="0 0 400 256">
+<title>VoiceDock — macOS dictation</title>
+<rect width="400" height="256" rx="21" fill="#11162e"/>
+<g stroke="#79ebcf" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="5">
+<path d="M347 49l20-20m-18 0h18v18" stroke-width="3"/>
+<path d="M128 74v12 M140 68v24 M152 57v46 M164 68v24 M176 47v66 M188 32v96 M200 56v48 M212 65v30 M224 48v64 M236 60v40 M248 69v22 M260 74v12 M272 70v20" stroke-width="7"/></g>
+<g font-family="Arial,sans-serif" text-anchor="middle"><text x="200" y="183" font-size="39" font-weight="bold" fill="white">VoiceDock</text><text x="200" y="224" font-size="25" fill="#79ebcf">macOS dictation</text></g></svg>
