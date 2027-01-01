@@ -1,7 +1,8 @@
-![Rajan Garudkar — Backend engineering and applied AI, India](./assets/profile-header.svg)
+![Rajan Garudkar — Backend engineering and applied AI, India](https://raw.githubusercontent.com/RAJANGKR/RAJANGKR/557d737734400a32496cf2e42b2b1921b404950d/assets/profile-header.svg)
 
 <p align="center">
   <a href="https://rajangarudkar.vercel.app/"><b>Portfolio ↗</b></a> &nbsp; · &nbsp;
+  <a href="https://rajangarudkar.vercel.app/rajan-garudkar-resume.pdf">Résumé</a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/rajan-garudkar/">LinkedIn</a> &nbsp; · &nbsp;
   <a href="mailto:garudkarrajan7@gmail.com">Email</a> &nbsp; · &nbsp;
   <a href="https://github.com/RAJANGKR?tab=repositories">Repositories</a>
